@@ -1,0 +1,2 @@
+## Buttons and Join Secrets cannot be together
+Buttons and Join Secrets cannot be used at the same because Join Secret adds an <kbd>Ask to join</kbd> button to your rich presence. Join Secret allows you to send game invites, adding <kbd>Invite to join</kbd> option when you right click other users and option to send game invites on a channel. You can still enter both a Join Secret and buttons. However, you will have to choose between them each time you run the presence.
